@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Liquid Engine</title>
+    <sparkle:bundleIdentifier>local.liquidengine.wallpapers</sparkle:bundleIdentifier>
+    <item>
+      <title>Liquid Engine 1.0.0</title>
+      <pubDate>Thu, 17 Dec 2026 07:52:53 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/amen4weiz/Liquid-Engine/releases/download/v1.0.0/Liquid-Engine-1.0.0-arm64.zip" length="57727458" type="application/octet-stream" sparkle:edSignature="PqXUFc2v9gReeBiq/UHoJTyx2uy9hB2Wm7zFRsMSw7spPlQHkIerr7YkTEMCqrAJWYLstD4Iz2TeHQ9ibs4RCw=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: WfyyVDuqLJY/kV3EDYiQiLjdGjwzohe/wsEaAohqN+kDItxlV4Zw/japwYCBtInyKHtVYcqozffVYs34F+OjBw==
+length: 1204
+-->
