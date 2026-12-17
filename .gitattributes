@@ -1,0 +1,3 @@
+appcast.xml -text
+# Preserve upstream copyright and license files verbatim.
+ThirdParty/*.txt -text -whitespace

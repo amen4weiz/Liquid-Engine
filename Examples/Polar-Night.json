@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "Полярная ночь",
+  "base": {
+    "contrast": 1.04,
+    "saturation": 0.88,
+    "vignette": 0.35,
+    "vignetteTint": "#081634",
+    "parallax": 0.16,
+    "cursor": "glow",
+    "cursorTint": "#A6E5F4",
+    "cursorStrength": 0.21
+  },
+  "layers": [
+    {
+      "type": "digital", "name": "Время", "style": "editorial",
+      "x": 0.5, "y": 0.335, "fontSize": 136, "tracking": -3,
+      "backgroundOpacity": 0, "color": "#FFF6E6", "shadow": 0.32, "showDate": false
+    },
+    {
+      "type": "date", "name": "Сегодня", "style": "clean",
+      "x": 0.5, "y": 0.458, "fontSize": 23, "tracking": 3.2,
+      "backgroundOpacity": 0, "color": "#E7F7FA", "shadow": 0.32
+    },
+    {
+      "type": "circle", "name": "Полярная звезда", "width": 10, "x": 0.5, "y": 0.198,
+      "gradient": false, "alpha": 1, "color": "#FFE8BA", "motion": "pulse", "duration": 6, "amount": 0.58
+    },
+    {
+      "type": "circle", "name": "Орбита", "width": 34, "x": 0.5, "y": 0.198,
+      "gradient": false, "alpha": 0, "strokeWidth": 1.7, "stroke": "#FFE3AF", "strokeAlpha": 0.76,
+      "motion": "shimmer", "duration": 6, "amount": 0.48
+    },
+    {
+      "type": "line", "name": "Запад", "width": 82, "height": 1.7, "radius": 0.8,
+      "x": 0.446, "y": 0.198, "gradient": true, "color": "#FFE3AF", "alpha": 0.05,
+      "second": "#FFE3AF", "secondAlpha": 0.86, "gradientAngle": 0
+    },
+    {
+      "type": "line", "name": "Восток", "width": 82, "height": 1.7, "radius": 0.8,
+      "x": 0.554, "y": 0.198, "gradient": true, "color": "#FFE3AF", "alpha": 0.86,
+      "second": "#FFE3AF", "secondAlpha": 0.05, "gradientAngle": 0
+    },
+    {
+      "type": "stars", "intensity": 0.27, "size": 0.92, "tint": "#D6F8FF",
+      "flicker": 0.57, "tempo": 0.56, "particleOpacity": 0.75, "seed": 815
+    },
+    {
+      "type": "gradient", "name": "Сумерки", "color": "#081935", "alpha": 0.62,
+      "second": "#092339", "secondAlpha": 0.02, "gradientAngle": 90
+    }
+  ]
+}

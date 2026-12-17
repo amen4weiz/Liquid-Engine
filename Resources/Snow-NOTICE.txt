@@ -1,0 +1,9 @@
+EffectsLibrary by Stream (Stefan Blos and Amos Gyamfi), Apache License 2.0
+https://github.com/GetStream/effects-library/tree/eaf607ba6d02eabc54a6936858e51a3d0b608f7c
+SnowViewRepresentable and EffectsViewRepresentable (Stefan Blos, March 2022)
+adapted in Sources/Snowfall.swift to AppKit, unflipped layers, custom velocity,
+texture sampling, wind and density controls. See EffectsLibrary-LICENSE.txt.
+
+SnowCrystal1, 2, 5 and 7 are unmodified snow sprites from Seasons.
+Copyright (c) 2026 Michael Pierce, MIT. See Seasons-LICENSE.txt.
+https://github.com/michaeldpj/mac-screensaver/tree/69792a8f7e5b730bf89b80d776f3b06fc8aa0915/Resources/sprites/snow

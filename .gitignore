@@ -1,0 +1,14 @@
+.DS_Store
+.tools/
+.build/
+Engine/target/
+*.app/
+*.zip
+Release/
+
+*.key
+*.p12
+*.pem
+*.dmg
+.env
+.env.*

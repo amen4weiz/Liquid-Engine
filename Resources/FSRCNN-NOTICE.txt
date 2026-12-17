@@ -1,0 +1,18 @@
+FSRCNN ×2 · Saafke / FSRCNN_Tensorflow
+https://github.com/Saafke/FSRCNN_Tensorflow
+Apache License, Version 2.0 (see FSRCNN-LICENSE.txt)
+
+Original pretrained weights
+https://github.com/Saafke/FSRCNN_Tensorflow/blob/6a4812c4ef1c4f5947d79beafa32a05a6eb4a94d/models/FSRCNN_x2.pb
+SHA-256 366b33f0084c7b3f2bf6724f0a2c77bca94fcec9d7b6d72389d330073b380d5c
+
+Liquid Engine converted the TensorFlow graph to Core ML, fixed the input
+size at 256 × 256 pixels and incorporated RGB / luma conversion and bicubic
+chrominance reconstruction. The original learned parameters are preserved.
+The conversion script is Scripts/ConvertFSRCNN.py.
+
+Model architecture
+Dong, Loy and Tang. Accelerating the Super-Resolution Convolutional Neural
+Network. ECCV 2016.
+Shi et al. Real-Time Single Image and Video Super-Resolution Using an
+Efficient Sub-Pixel Convolutional Neural Network. CVPR 2016.
