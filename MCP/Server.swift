@@ -11,7 +11,7 @@ private struct Server {
     private static let legacy = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"]
     private static let supported = [current] + legacy
     private static let prefix = "io.modelcontextprotocol/"
-    private static let identity = ["name": "liquid-engine", "version": "1.0.0"]
+    private static let identity = ["name": "liquid-engine", "version": "1.0.1"]
     private static let capabilities: Object = ["tools": Object()]
     private static let instructions = L("Соберите оформление обоев в JSON по образцу liquid_guide. Проверьте проект и покажите пользователю визуализацию на демонстрационном фоне. Сохраняйте в liquid_create только по просьбе пользователя. Фон человек выбирает в Liquid Engine. Сервер не видит его обои и не меняет рабочий стол.")
     private static let maxLine = 1_048_576

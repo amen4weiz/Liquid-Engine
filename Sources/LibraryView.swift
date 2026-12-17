@@ -4,10 +4,10 @@ let aqua = Color(red: 0.39, green: 0.88, blue: 0.85)
 let canvas = Color(red: 0.061, green: 0.071, blue: 0.098)
 
 struct LibraryView: View {
-    // Reserve the title bar once for both columns. The glass belongs only to navigation.
-    private let titleBarHeight: CGFloat = 44
+    // Both columns move together, independently of the native window controls.
+    private let topInset: CGFloat = 16
     private let headingHeight: CGFloat = 40
-    private let sectionSpacing: CGFloat = 13
+    private let sectionSpacing: CGFloat = 12
     private let sectionHeight: CGFloat = 38
     private let contentGap: CGFloat = 14
 
@@ -24,16 +24,16 @@ struct LibraryView: View {
             } else {
                 HStack(spacing: 0) {
                     VStack(alignment: .leading, spacing: contentGap) {
-                        // The brand occupies the same two rows as the title and
-                        // library switcher. Both glass and artwork begin below.
-                        HStack(spacing: 6) {
+                        // Keep the app name on the section switcher's centerline.
+                        HStack(spacing: 4) {
                             Image(nsImage: model.icons.image ?? NSApp.applicationIconImage)
-                                .resizable().frame(width: 42, height: 42)
+                                .resizable().frame(width: 40, height: 40)
                             Text("Liquid Engine").font(.system(size: 17, weight: .semibold))
                                 .kerning(-0.4).lineLimit(1)
                         }
-                        .frame(height: headingHeight + sectionSpacing + sectionHeight)
-                        .frame(maxWidth: .infinity, alignment: .center)
+                        .padding(.leading, 12)
+                        .frame(height: sectionHeight)
+                        .padding(.top, headingHeight + sectionSpacing)
 
                         GeometryReader { proxy in
                             sidebar(compact: proxy.size.height < (model.download.isEmpty ? 505 : 580))
@@ -61,7 +61,7 @@ struct LibraryView: View {
                         }
                     }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
                 }
-                .padding(.top, titleBarHeight)
+                .padding(.top, topInset)
             }
         }
         .disabled(model.workshopDetail != nil)

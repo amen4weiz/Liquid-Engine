@@ -4,7 +4,7 @@
 
 **Обои для Mac из вашей ленты Pinterest.** Каждые пять минут Liquid Engine выбирает случайное фото из рекомендаций. Понравившиеся снимки можно оставить в библиотеке, отредактировать или сменить на живые обои из Мастерской Steam.
 
-[Скачать 1.0.0 для Apple Silicon](https://github.com/amen4weiz/Liquid-Engine/releases/download/v1.0.0/Liquid-Engine-1.0.0-arm64.dmg) · [Релиз и контрольные суммы](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.0) · [Руководство](Docs/Guide.ru.md) · [Сборка](BUILDING.md) · [ИИ и MCP](AI.md)
+[Скачать 1.0.1 для Apple Silicon](https://github.com/amen4weiz/Liquid-Engine/releases/download/v1.0.1/Liquid-Engine-1.0.1-arm64.dmg) · [Релиз и контрольные суммы](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.1) · [Руководство](Docs/Guide.ru.md) · [Сборка](BUILDING.md) · [ИИ и MCP](AI.md)
 
 Нужна macOS 26 или новее. Откройте DMG и перенесите **Liquid Engine.app** в **Программы**. Для начала можно выбрать одно из четырёх встроенных видео или добавить своё фото. Вход в аккаунт для этого не нужен.
 

@@ -1,10 +1,10 @@
-# Liquid Engine 1.0.0
+# Liquid Engine 1.0.1
 
 [English](README.md) · [Русский](README.ru.md) · 简体中文
 
 在 Mac 上把 Pinterest 首页推荐设为自动轮换壁纸。Liquid Engine 会打乱照片顺序，默认每 **5 分钟**换一张。切换窗口、滑到其他桌面、进入全屏幕应用或关闭主窗口，轮换都会继续。
 
-适用于搭载 Apple 芯片、运行 macOS 26 或更高版本的 Mac。[下载 1.0.0](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.0) · [隐私说明](PRIVACY.md) · [从源码构建](BUILDING.md)
+适用于搭载 Apple 芯片、运行 macOS 26 或更高版本的 Mac。[下载 1.0.1](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.1) · [隐私说明](PRIVACY.md) · [从源码构建](BUILDING.md)
 
 > 此版本使用临时签名（ad hoc），未经 Apple 公证。macOS 可能会阻止首次打开。请核对下载来源，或按[构建指南](BUILDING.md)自行构建。
 

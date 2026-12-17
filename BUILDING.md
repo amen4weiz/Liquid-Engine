@@ -38,7 +38,7 @@ Keep an encrypted offline backup of the private key. Never commit it, print it o
 
 ## Publish a release
 
-1. In `Info.plist`, set `CFBundleShortVersionString` to a new three-part version and increase `CFBundleVersion`. Sparkle compares build numbers. Version `1.0.0` uses build `15`.
+1. In `Info.plist`, set `CFBundleShortVersionString` to a new three-part version and increase `CFBundleVersion`. Sparkle compares build numbers. Version `1.0.1` uses build `16`.
 2. Build and test as above. Then run the packaging commands below on the signing Mac.
 
    ```sh
@@ -47,7 +47,7 @@ Keep an encrypted offline backup of the private key. Never commit it, print it o
    ./Scripts/appcast.sh --verify
    ```
 
-3. Publish a GitHub Release tagged `v<version>` with the DMG for first installs, the ZIP for Sparkle and both SHA-256 files from `Release/`. Keep the ZIP filename exactly as generated, for example `Liquid-Engine-1.0.0-arm64.zip`.
+3. Publish a GitHub Release tagged `v<version>` with the DMG for first installs, the ZIP for Sparkle and both SHA-256 files from `Release/`. Keep the ZIP filename exactly as generated, for example `Liquid-Engine-1.0.1-arm64.zip`.
 4. Once the ZIP is publicly downloadable, commit the generated `appcast.xml` to the root of `main`. Preserve its exact bytes, including line endings. Editing the XML or repacking the ZIP invalidates the signature.
 5. On a test Mac with an older updater-enabled build, choose **Liquid Engine → Check for Updates…**, confirm the installation and verify that the app relaunches at the new version. Automatic checks and downloads default to off.
 

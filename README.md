@@ -4,7 +4,7 @@ English · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
 
 **Turn your Pinterest home feed into a rotating Mac wallpaper.** Liquid Engine picks a random photo every five minutes, even while you work on another desktop. Keep the ones you like, edit them, or switch to live wallpapers from Steam Workshop.
 
-[Download 1.0.0 for Apple silicon](https://github.com/amen4weiz/Liquid-Engine/releases/download/v1.0.0/Liquid-Engine-1.0.0-arm64.dmg) · [Release and checksums](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.0) · [Privacy](PRIVACY.md) · [Build from source](BUILDING.md) · [AI and MCP](AI.md)
+[Download 1.0.1 for Apple silicon](https://github.com/amen4weiz/Liquid-Engine/releases/download/v1.0.1/Liquid-Engine-1.0.1-arm64.dmg) · [Release and checksums](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.1) · [Privacy](PRIVACY.md) · [Build from source](BUILDING.md) · [AI and MCP](AI.md)
 
 Requires macOS 26 or later. Drag **Liquid Engine.app** from the DMG to **Applications**. Try one of the four included videos or add a photo. Both work without an account.
 

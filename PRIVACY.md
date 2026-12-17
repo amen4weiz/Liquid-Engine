@@ -2,7 +2,7 @@
 
 [English overview](README.md) · [Объяснение на русском](README.ru.md) · [中文说明](README.zh-Hans.md)
 
-Liquid Engine 1.0.0 runs on your Mac. Local images, videos, the editor, Core ML upscaling and included wallpapers work without an account. There is no Liquid Engine account service, analytics endpoint or developer-operated relay in this source tree. Steam, Pinterest, GitHub and their content providers receive the requests made to their services, including normal connection information such as your IP address.
+Liquid Engine 1.0.1 runs on your Mac. Local images, videos, the editor, Core ML upscaling and included wallpapers work without an account. There is no Liquid Engine account service, analytics endpoint or developer-operated relay in this source tree. Steam, Pinterest, GitHub and their content providers receive the requests made to their services, including normal connection information such as your IP address.
 
 This page describes the published code. It is not an independent security audit. An ordinary desktop app can access files available to your macOS user. Install only software you trust.
 
@@ -59,10 +59,10 @@ The [updater](Sources/Updates.swift) uses [Sparkle](https://sparkle-project.org/
 
 ## Verify a download
 
-Download both the DMG and its `.sha256` file from [the 1.0.0 release](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.0). Run this in the folder containing both files.
+Download both the DMG and its `.sha256` file from [the 1.0.1 release](https://github.com/amen4weiz/Liquid-Engine/releases/tag/v1.0.1). Run this in the folder containing both files.
 
 ```sh
-shasum -a 256 -c Liquid-Engine-1.0.0-arm64.dmg.sha256
+shasum -a 256 -c Liquid-Engine-1.0.1-arm64.dmg.sha256
 ```
 
 Check the installed bundle from Terminal with the following command. Adjust the path if you installed it somewhere else.
